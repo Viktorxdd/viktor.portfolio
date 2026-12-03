@@ -33,6 +33,13 @@ function CvPage() {
   const work = experience.filter((entry) => entry.type !== 'education')
   const education = experience.filter((entry) => entry.type === 'education')
 
+  // A project that an experience entry already describes would repeat itself
+  // under "projects", so the CV only lists the others.
+  const coveredSlugs = new Set(experience.map((entry) => entry.project))
+  const ownProjects = projects.filter(
+    (project) => !coveredSlugs.has(project.slug),
+  )
+
   // The rest of the site is dark: keep the whole canvas white while the CV
   // is shown, so no dark strip appears below the sheet (e.g. in the PDF).
   useEffect(() => {
@@ -137,7 +144,7 @@ function CvPage() {
 
         <section className={styles.section}>
           <h2 className={styles.heading}>{t.cv.headings.projects}</h2>
-          {projects.map((project) => (
+          {ownProjects.map((project) => (
             <article key={project.slug} className={styles.entry}>
               <h3 className={styles.entryTitle}>{project.title}</h3>
               <p className={styles.text}>{project.summary}</p>

@@ -72,7 +72,7 @@ const sv = {
   cv: {
     role: 'Fullstack-utvecklare',
     summary:
-      'Under utbildning till fullstack-utvecklare, med flera års erfarenhet av teknisk support. Jag bygger just nu en webbplattform på Irori Security och är van att arbeta under tidspress och prestera under den.',
+      'Fullstack-utvecklare under utbildning. Just nu gör jag LIA hos Irori Security, där jag bygger en intern läroplattform i Java, Spring Boot, React och Azure. Innan utbildningen jobbade jag nästan fyra år med teknisk support.',
     headings: {
       experience: 'erfarenhet',
       education: 'utbildning',
@@ -163,7 +163,7 @@ const en: Translations = {
   cv: {
     role: 'Full-stack developer',
     summary:
-      "In training to become a full-stack developer, with several years of experience in technical support. I'm currently building a web platform at Irori Security and I'm used to working under time pressure and performing under it.",
+      "Full-stack developer in training. I'm currently doing my internship at Irori Security, where I'm building an internal learning platform with Java, Spring Boot, React and Azure. Before my studies I worked in technical support for almost four years.",
     headings: {
       experience: 'experience',
       education: 'education',

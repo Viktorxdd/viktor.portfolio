@@ -11,12 +11,20 @@ const EXPERIENCE: Experience[] = [
     start: '2026-08',
     description: {
       sv: [
-        'Bygger en webbplattform för Yokoten, interna presentationer där medarbetare delar kunskap med varandra.',
-        'Man kan ansöka om att hålla en presentation, administratörer godkänner och bokar datum, och övriga anmäler sig som deltagare.',
+        'En intern läroplattform där medarbetare föreslår presentationer som administratörer godkänner och lägger in i schemat. Kollegor kan sedan anmäla sig. Jag ansvarar för databas, backend, frontend och drift.',
+        'Backend i Java och Spring Boot, med ett REST API i tre lager och behörigheter via Spring Security.',
+        'Frontend i React och TypeScript.',
+        'Infrastrukturen skriver jag som kod i Bicep. Appen körs i Azure Container Apps med Cosmos DB, Key Vault och ett privat nätverk.',
+        'Automatiska tester och driftsättning (CI/CD) i GitHub Actions. Integrationstesterna körs mot en emulator för Cosmos DB i Testcontainers.',
+        'Utvecklingsmiljön kan rivas och byggas upp igen för att spara pengar.',
       ],
       en: [
-        'Building a web platform for Yokoten, internal presentations where employees share knowledge with each other.',
-        'You can apply to give a presentation, admins approve it and book a date, and everyone else can sign up to attend.',
+        "An internal learning platform where employees propose talks that admins approve and put on the schedule. Colleagues can then sign up. I'm responsible for the database, backend, frontend and operations.",
+        'Backend in Java and Spring Boot, with a three-layer REST API and access control through Spring Security.',
+        'Frontend in React and TypeScript.',
+        'I write the infrastructure as code in Bicep. The app runs on Azure Container Apps with Cosmos DB, Key Vault and a private network.',
+        'Automated tests and deployment (CI/CD) in GitHub Actions. The integration tests run against a Cosmos DB emulator in Testcontainers.',
+        'The dev environment can be torn down and rebuilt to save money.',
       ],
     },
     tech: [
@@ -28,7 +36,7 @@ const EXPERIENCE: Experience[] = [
       'Azure',
       'Bicep',
     ],
-    project: 'yokoten',
+    project: 'learning-platform',
   },
   {
     type: 'education',
@@ -38,6 +46,7 @@ const EXPERIENCE: Experience[] = [
     },
     organization: 'Företagsuniversitetet',
     start: '2024-08',
+    end: '2026-12',
     description: {
       sv: [
         'Kurser i bland annat HTML och CSS, JavaScript, React och Angular, databaser, backend med Node.js och Java, säker applikationslivscykel och agilt arbetssätt.',
@@ -57,18 +66,17 @@ const EXPERIENCE: Experience[] = [
     start: '2025-10',
     end: '2026-01',
     description: {
-      sv: ['Byggde en intern webbplats för projektidéer.'],
-      en: ['Created an internal website for project ideas.'],
+      sv: [
+        'Byggde en intern webbplats för projektidéer. Lärde mig grunderna i Azure.',
+        'Serverlöst API i C# med Azure Functions och frontend i TypeScript på Static Web Apps.',
+        'Inloggning med Microsoft Entra ID via MSAL. Infrastrukturen skrev jag i Bicep.',
+      ],
+      en: [
+        'Built an internal website for project ideas. Learned the basics of Azure.',
+        'Serverless API in C# with Azure Functions, and a TypeScript frontend on Static Web Apps.',
+        'Login with Microsoft Entra ID through MSAL. I wrote the infrastructure in Bicep.',
+      ],
     },
-    tech: [
-      'Azure Functions',
-      'Static Web Apps',
-      'Cosmos DB',
-      'MSAL',
-      'Bicep',
-      'C#',
-      'TypeScript',
-    ],
   },
   {
     type: 'work',
@@ -81,27 +89,21 @@ const EXPERIENCE: Experience[] = [
     end: '2023-08',
     description: {
       sv: [
-        'Skötte företagets europeiska kundsupport själv.',
-        'Svarade på ärenden via mejl och telefon och tog egna beslut på nivå 1 och 2.',
-        'Skapade en process för lagerhantering.',
-        'Hjälpte till att planera utbyggnaden av kontoret i USA enligt ISO/NCR.',
-        'Gav kundfeedback till produkt- och utvecklingsteamen.',
-        'Bidrog till externa revisioner och förbättrade interna processer.',
+        'Ansvarade ensam för kundsupporten i Europa, via mejl och telefon.',
+        'Tog fram en rutin för lagerhantering.',
+        'Hjälpte kunder med hårdvara och mjukvara, och skötte logistiken för hårdvaran.',
       ],
       en: [
-        "Managed the company's European customer support on my own.",
-        'Answered tickets by email and phone and made my own decisions on level 1 and 2 tickets.',
-        'Created an inventory management process.',
-        'Helped plan the US office expansion according to ISO/NCR requirements.',
-        'Gave customer feedback to the product and engineering teams.',
-        'Contributed to external audits and improved internal processes.',
+        'Ran the customer support for Europe on my own, by email and phone.',
+        'Set up a routine for inventory management.',
+        'Helped customers with hardware and software, and handled the hardware logistics.',
       ],
     },
   },
   {
     type: 'work',
     title: {
-      sv: 'Technical Support',
+      sv: 'Teknisk support',
       en: 'Technical Support',
     },
     organization: 'Teleperformance',
@@ -109,18 +111,10 @@ const EXPERIENCE: Experience[] = [
     end: '2021-11',
     description: {
       sv: [
-        'Telefon- och chattsupport mot privatkunder.',
-        'Hanterade flera ärenden samtidigt, ibland upp till tre chattar åt gången.',
-        'Kundnöjdhet över 90 % på tusentals ärenden.',
-        'Befordrad två gånger, först till en specialistroll och sedan till ett dedikerat chattteam.',
-        'Arbetade efter strikta SLA:er och GDPR-krav.',
+        'Hjälpte privatkunder med Apples produkter via telefon och chatt. Befordrad två gånger.',
       ],
       en: [
-        'Phone and chat support in a business-to-customer environment.',
-        'Handled several cases at the same time, sometimes up to 3 chats at once.',
-        'Customer satisfaction above 90% across thousands of issues.',
-        'Promoted twice, first to a specialist role and then to a dedicated chat team.',
-        'Worked to strict SLAs and GDPR requirements.',
+        'Helped consumers with Apple products by phone and chat. Promoted twice.',
       ],
     },
   },

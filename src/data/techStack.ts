@@ -68,9 +68,9 @@ const TECH_STACK: TechItem[] = [
     icon: '/icons/bicep.svg',
   },
   {
-    name: 'GitHub',
+    name: 'Git',
     category: 'tool',
-    icon: '/icons/github.svg',
+    icon: '/icons/git.svg',
   },
   {
     name: 'Claude Code',

@@ -3,23 +3,23 @@ import { SITE_URL } from './profile'
 
 const PROJECTS: Project[] = [
   {
-    slug: 'yokoten',
+    slug: 'learning-platform',
     title: {
-      sv: 'Yokoten-plattformen',
-      en: 'The Yokoten platform',
+      sv: 'Intern läroplattform',
+      en: 'Internal learning platform',
     },
     summary: {
-      sv: 'Webbplattform för att ansöka om, godkänna och boka Yokoten, interna presentationer där medarbetare delar kunskap.',
-      en: 'A web platform for applying for, approving and booking Yokoten, internal presentations where employees share knowledge.',
+      sv: 'Webbplats där medarbetare föreslår, godkänner och bokar interna presentationer för att dela kunskap med varandra.',
+      en: 'A website where employees propose, approve and book internal talks to share knowledge with each other.',
     },
     description: {
       sv: [
-        'En Yokoten är en intern presentation på Irori där medarbetare delar kunskap. Man ansöker om att hålla en, administratörer godkänner och bokar datum, och övriga anmäler sig.',
+        'En intern läroplattform på Irori där medarbetare föreslår presentationer för att dela kunskap. Administratörer godkänner och lägger in dem i schemat, och kollegor kan anmäla sig. Internt heter presentationerna Yokoten, och det är därför namnet syns på skärmbilderna.',
         'Jag bygger den ensam under min LIA hos Irori Security, med en handledare som hjälper mig. Backend byggs fortfarande.',
         'Skärmbilderna visar frontend med mockdata. Alla namn och uppgifter är påhittade.',
       ],
       en: [
-        'A Yokoten is an internal presentation at Irori where employees share knowledge. You apply to give one, admins approve it and book a date, and everyone else can sign up to attend.',
+        'An internal learning platform at Irori where employees propose talks to share knowledge. Admins approve them and put them on the schedule, and colleagues can sign up. Internally the talks are called Yokoten, which is why that name shows up in the screenshots.',
         "I'm building it on my own during my internship (LIA) at Irori Security, with a supervisor who helps me. The backend is still being built.",
         'The screenshots show the frontend with mock data. All names and information are made up.',
       ],
@@ -36,7 +36,6 @@ const PROJECTS: Project[] = [
       'Cosmos DB',
       'Azure',
       'Bicep',
-      'Claude Code',
     ],
     images: [
       {
@@ -87,8 +86,8 @@ const PROJECTS: Project[] = [
       en: 'Portfolio website',
     },
     summary: {
-      sv: 'Min portfolio med terminaltema och stöd för svenska och engelska.',
-      en: 'My portfolio with a terminal theme and support for Swedish and English.',
+      sv: 'En statisk sida i React och TypeScript med terminaltema.',
+      en: 'A static site in React and TypeScript with a terminal theme.',
     },
     description: {
       sv: [
@@ -104,7 +103,7 @@ const PROJECTS: Project[] = [
       sv: 'Design och utveckling',
       en: 'Design and development',
     },
-    tech: ['TypeScript', 'React', 'Vite', 'CSS', 'Claude Code'],
+    tech: ['TypeScript', 'React', 'Vite', 'CSS'],
     images: [
       {
         src: '/images/portfolio-hero.png',
