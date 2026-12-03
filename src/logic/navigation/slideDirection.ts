@@ -1,9 +1,6 @@
 // Where the incoming page enters from during a slide transition.
 export type SlideDirection =
-  | 'from-right'
-  | 'from-left'
-  | 'from-top'
-  | 'from-bottom'
+  'from-right' | 'from-left' | 'from-top' | 'from-bottom'
 
 // Same order as the Navbar. Going to a later section slides in from the
 // right, to an earlier one from the left.

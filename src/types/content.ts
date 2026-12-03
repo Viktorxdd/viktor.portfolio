@@ -29,7 +29,7 @@ export type Experience = {
   project?: string // slug of the project that covers this work, so the CV can skip repeating its tech
 }
 
-export type Hobby = {
+type Hobby = {
   label: Localized<string>
   description: Localized<string[]> // one array element per paragraph, may contain [text](https://…) links
 }
@@ -40,11 +40,7 @@ export type About = {
 }
 
 export type TechCategory =
-  | 'language'
-  | 'framework'
-  | 'tool'
-  | 'database'
-  | 'cloud'
+  'language' | 'framework' | 'tool' | 'database' | 'cloud'
 
 export type TechItem = {
   name: string // must match the names used in Project.tech

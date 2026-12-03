@@ -1,0 +1,7 @@
+# Hand-written notes for Claude Code, kept as written.
+CLAUDE.md
+.claude/
+
+# Kept exactly as it is deployed. Prettier wants trailing commas in JSONC,
+# and the working config is not worth changing for that.
+wrangler.jsonc
