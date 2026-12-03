@@ -11,7 +11,7 @@ Terminal-inspirerad, endast mörkt läge (ingen temaväxling, ingen `ThemeProvid
 
 ## Design-tokens
 
-Bara ett fast set CSS-variabler i `:root`, ingen `[data-theme]`. Definieras i `src/presentation/styles/tokens.css` och importeras en gång i `main.tsx`. Inga hårdkodade färger eller typsnitt i komponenter – allt går via `var(--...)`.
+Bara ett fast set CSS-variabler i `:root`, ingen `[data-theme]`. Definieras i `src/presentation/styles/tokens.css` och importeras en gång i `index.css`. Inga hårdkodade färger eller typsnitt i komponenter – allt går via `var(--...)`.
 
 ```css
 :root {
@@ -47,8 +47,10 @@ Mobile-first. Skriv basstilen för minsta skärm, bygg upp med `min-width`-media
 ## Navigation och layout
 
 - Hero-sidan visar navigationen centrerat på skärmen (egen inline-nav, inte den delade `Navbar`) – avsiktligt undantag.
-- Undersidorna använder den delade `Navbar` (`presentation/components/Navbar/`): en vanlig header-rad högst upp (inte fast/överlagd), hemlänk (`viktor@portfolio`) till vänster, sektionslänkar till höger i stil `-> /about` (pil+slash tonar in vid hover, döljer länken till sidan man redan är på).
+- Undersidorna använder den delade `Navbar` (`presentation/components/Navbar/`): en vanlig header-rad högst upp (inte fast/överlagd), hemlänk (`viktor@portfolio`) till vänster, sektionslänkar i mitten i stil `-> /about` (pil+slash tonar in vid hover, döljer länken till sidan man redan är på) och språkväxlaren (`LanguageToggle`) längst till höger.
+- På hero-sidan sitter språkväxlaren fast uppe till höger, som prompten uppe till vänster.
 - Innehållet på undersidorna är vänsterjusterat, inte centrerat.
+- `/cv` är ett avsiktligt undantag: en ljus, utskriftsvänlig A4-sida (vit bakgrund) med egna färgvariabler i `CvPage.module.css`, inte sidans tokens.
 
 ## Kvalitet
 

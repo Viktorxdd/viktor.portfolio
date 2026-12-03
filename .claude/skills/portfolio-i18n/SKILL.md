@@ -9,7 +9,7 @@ Egen lösning, inget bibliotek.
 
 ## Språkväxlare
 
-Uppe i hörnet på alla sidor: svensk och engelsk flagga. Varje knapp ska ha `aria-label` (t.ex. "Byt till engelska" / "Switch to Swedish") och markera aktivt språk med `aria-pressed`.
+Uppe i hörnet på alla sidor: två textknappar, `SE` och `GB`, i terminalstil (`lang: [SE] GB`, det aktiva språket med hakparenteser och accentfärg). Det är inga flaggor. Varje knapp har `aria-label` (t.ex. "Byt till engelska" / "Switch to Swedish") och markerar aktivt språk med `aria-pressed`. Komponenten heter `LanguageToggle`.
 
 ## LanguageProvider
 
@@ -36,5 +36,5 @@ Innehållsdata använder typen `Localized<T> = { sv: T; en: T }` för alla över
 
 ## Övrigt
 
-- Uppdatera `document.title` per sida och språk.
+- Uppdatera `document.title` per sida och språk med hooken `useDocumentTitle`. Komponenter hämtar UI-texter med `useTranslations()`.
 - Språk i sökvägen (`/en/projects`) används inte – språket sparas i state/localStorage. Enda undantaget är `?lang=` ovan, så att en delad länk kan öppnas på ett visst språk.
